@@ -7,7 +7,7 @@ Create ACE Music songs and lyrics, upload reference audio, cover one owned track
 ## Install
 
 ```sh
-codex plugin marketplace add AceDataCloud/ACEMusicCodex --ref v0.1.1
+codex plugin marketplace add AceDataCloud/ACEMusicCodex --ref v0.1.2
 codex plugin add ace-music@acedatacloud-ace-music
 ```
 

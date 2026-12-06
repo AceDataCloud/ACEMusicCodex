@@ -1,5 +1,7 @@
 # ACE Music for Codex
 
+> **Current ACE Music plugin for ChatGPT and Codex.** Ace Data Cloud now maintains the OAuth-connected plugin in AceMusicMCP. Download its portable ZIP from the service release. Users of this legacy Codex marketplace can install the replacement separately and connect their Ace account. The tagged versions retain the original Skill and token-based setup. [Current release](https://github.com/AceDataCloud/AceMusicMCP/releases/tag/openai-ace-music-2026.1207.0) · [Download plugin ZIP](https://github.com/AceDataCloud/AceMusicMCP/releases/download/openai-ace-music-2026.1207.0/ace-music-2026.1207.0.zip) · [Service plugin guide](https://github.com/AceDataCloud/AceMusicMCP/tree/main/openai)
+
 [简体中文](readme/README_zh_Hans.md)
 
 Create ACE Music songs and lyrics, upload reference audio, cover one owned track, blend two, and retrieve the original task. This Codex integration connects to the [hosted ACE Music MCP](https://platform.acedata.cloud/documents/mcp-acemusic?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=acemusiccodex_readme_tool_reference). You can use the plugin independently of other music integrations.
